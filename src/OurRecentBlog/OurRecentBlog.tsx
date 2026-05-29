@@ -218,11 +218,11 @@ export default function OurRecentBlog() {
           position: "relative",
           boxSizing: "border-box",
           zIndex: 10,
-          transform: "translateY(50%)", 
+          transform: "translateY(75%)", 
       
         }}
       >
-
+ 
         <div
           style={{
             position: "absolute",

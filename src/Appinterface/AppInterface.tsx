@@ -28,7 +28,7 @@ export default function AppInterface() {
       <h2
         style={{
           position: "absolute",
-          left: 335,
+          left: 375,
           top: 0,
           width: 625,
           height: 48,
@@ -51,7 +51,7 @@ export default function AppInterface() {
       <p
         style={{
           position: "absolute",
-          left: 347,
+          left: 375,
           top: 71,
           width: 601,
           height: 70,
@@ -75,7 +75,7 @@ export default function AppInterface() {
         alt="App interface screens"
         style={{
           position: "absolute",
-          left: 114,
+          left: 180,
           top: 141,
           width: 1066,
           height: 622,
@@ -90,7 +90,7 @@ export default function AppInterface() {
         onClick={() => setActiveSlide((prev) => (prev - 1 + totalSlides) % totalSlides)}
         style={{
           position: "absolute",
-          left: 0,
+          left: 30,
           top: 488,
           width: 84,
           height: 84,
@@ -115,7 +115,7 @@ export default function AppInterface() {
         onClick={() => setActiveSlide((prev) => (prev + 1) % totalSlides)}
         style={{
           position: "absolute",
-          left: 1210,
+          left: 1290,
           top: 488,
           width: 84,
           height: 84,
@@ -141,7 +141,7 @@ export default function AppInterface() {
         alt="Slider dots"
         style={{
           position: "absolute",
-          left: 590,
+          left: 630,
           top: 863,
           objectFit: "contain",
           userSelect: "none",

@@ -155,7 +155,9 @@ function TeamCard({ member }: { member: TeamMember }) {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          gap: 16,
+          gap: 31,
+          position: "absolute",
+          top:504,
         }}
       >
         <SocialIcon src={ICON_FB} alt="Facebook" />
