@@ -27,7 +27,7 @@ export default function BlogHero() {
   return (
     <div style={{ width: "100%", height: 400, position: "relative" }}>
 
-      {/* Background */}
+      
       <img
         src={BG_IMAGE}
         alt=""
@@ -44,10 +44,10 @@ export default function BlogHero() {
         }}
       />
 
-      {/* Top info bar */}
+    
       <div style={{ position: "absolute", left: 0, top: 0, width: "100%", height: 57, display: "flex", alignItems: "center" }}>
 
-        {/* Email */}
+   
         <div style={{ position: "absolute", left: 135, top: 35, width: 183, height: 24, display: "flex", alignItems: "center", gap: 8 }}>
           <img src={EMAIL_ICON} alt="Email" style={{ width: 18, height: 18, objectFit: "contain", filter: "brightness(0) invert(1)" }} />
           <span style={{ color: "#fff", fontFamily: "'Josefin Sans', sans-serif", fontSize: "14px", fontWeight: 400, lineHeight: "24px", whiteSpace: "nowrap" }}>
@@ -55,7 +55,6 @@ export default function BlogHero() {
           </span>
         </div>
 
-        {/* Phone */}
         <div style={{ position: "absolute", left: 365, top: 35, width: 145, height: 24, display: "flex", alignItems: "center", gap: 8 }}>
           <img src={PHONE_ICON} alt="Phone" style={{ width: 18, height: 18, objectFit: "contain", filter: "brightness(0) invert(1)" }} />
           <span style={{ color: "#fff", fontFamily: "'Josefin Sans', sans-serif", fontSize: "14px", fontWeight: 400, lineHeight: "24px", whiteSpace: "nowrap" }}>
@@ -63,7 +62,7 @@ export default function BlogHero() {
           </span>
         </div>
 
-        {/* Social icons */}
+     
         <div style={{ position: "absolute", right: 105, top: 35, width: 162, height: 18, display: "flex", alignItems: "center", gap: 30 }}>
           {[
             { src: ICON_FB, alt: "Facebook" },
@@ -78,13 +77,13 @@ export default function BlogHero() {
         </div>
       </div>
 
-      {/* Navbar */}
+     
       <div style={{
         position: "absolute", left: 136, top: 74, width: 1170, height: 60,
         borderRadius: 6, backgroundColor: "#FFFFFF", boxShadow: "0 4px 24px rgba(0,0,0,0.10)",
       }}>
 
-        {/* Left nav links — clicking navigates back to home */}
+        
         {NAV_LEFT.map((item) => (
           <button
             key={item.label}
@@ -116,7 +115,7 @@ export default function BlogHero() {
           </button>
         ))}
 
-        {/* Center logo box — clicking goes to home */}
+       
         <div
           onClick={() => navigate("/")}
           style={{
@@ -129,7 +128,7 @@ export default function BlogHero() {
           <img src={LOGO_IMAGE} alt="Appolly" style={{ maxWidth: 152, maxHeight: 48, objectFit: "contain" }} />
         </div>
 
-        {/* Right nav links — Blog uses Link, Screenshot uses button */}
+       
         {NAV_RIGHT.map((item) =>
           item.label === "Blog" ? (
             <Link
@@ -182,7 +181,7 @@ export default function BlogHero() {
           )
         )}
 
-        {/* Download button */}
+       
         <button style={{
           position: "absolute", left: 1007, top: 5, width: 158, height: 50,
           borderRadius: 5, backgroundColor: "#5956E9", border: "none", cursor: "pointer",
@@ -193,7 +192,7 @@ export default function BlogHero() {
         </button>
       </div>
 
-      {/* BLOG heading */}
+
       <h1 style={{
         position: "absolute",
         left: 650,
@@ -209,7 +208,7 @@ export default function BlogHero() {
         Blog
       </h1>
 
-      {/* Breadcrumb: Home/Blog — Home part navigates back */}
+
       <div style={{
         position: "absolute",
         left: 650,

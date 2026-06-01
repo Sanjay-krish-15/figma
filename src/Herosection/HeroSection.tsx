@@ -30,7 +30,7 @@ export default function HeroSection() {
   return (
     <div style={{ width: "100%", height: 1024, position: "relative" }}>
 
-      {/* Background */}
+     
       <img
         src={BG_IMAGE}
         alt=""
@@ -47,10 +47,10 @@ export default function HeroSection() {
         }}
       />
 
-      {/* Top info bar */}
+     
       <div style={{ position: "absolute", left: 0, top: 0, width: "100%", height: 57, display: "flex", alignItems: "center" }}>
 
-        {/* Email */}
+        
         <div style={{ position: "absolute", left: 135, top: 35, width: 183, height: 24, display: "flex", alignItems: "center", gap: 8 }}>
           <img src={EMAIL_ICON} alt="Email" style={{ width: 18, height: 18, objectFit: "contain", filter: "brightness(0) invert(1)" }} />
           <span style={{ color: "#fff", fontFamily: "'Josefin Sans', sans-serif", fontSize: "14px", fontWeight: 400, lineHeight: "24px", whiteSpace: "nowrap" }}>
@@ -58,7 +58,7 @@ export default function HeroSection() {
           </span>
         </div>
 
-        {/* Phone */}
+      
         <div style={{ position: "absolute", left: 365, top: 35, width: 145, height: 24, display: "flex", alignItems: "center", gap: 8 }}>
           <img src={PHONE_ICON} alt="Phone" style={{ width: 18, height: 18, objectFit: "contain", filter: "brightness(0) invert(1)" }} />
           <span style={{ color: "#fff", fontFamily: "'Josefin Sans', sans-serif", fontSize: "14px", fontWeight: 400, lineHeight: "24px", whiteSpace: "nowrap" }}>
@@ -66,7 +66,7 @@ export default function HeroSection() {
           </span>
         </div>
 
-        {/* Social icons */}
+       
         <div style={{ position: "absolute", right: 105, top: 35, width: 162, height: 18, display: "flex", alignItems: "center", gap: 30 }}>
           {[
             { src: ICON_FB, alt: "Facebook" },
@@ -81,13 +81,13 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Navbar */}
+   
       <div style={{
         position: "absolute", left: 136, top: 74, width: 1170, height: 60,
         borderRadius: 6, backgroundColor: "#FFFFFF", boxShadow: "0 4px 24px rgba(0,0,0,0.10)",
       }}>
 
-        {/* Left nav links */}
+      
         {NAV_LEFT.map((item) => (
           <button
             key={item.label}
@@ -119,7 +119,7 @@ export default function HeroSection() {
           </button>
         ))}
 
-        {/* Center logo box */}
+        
         <div style={{
           position: "absolute", left: 485, top: -15, width: 200, height: 90,
           borderRadius: 6, backgroundColor: "#FFFFFF", boxShadow: "0 4px 20px rgba(0,0,0,0.12)",
@@ -128,7 +128,7 @@ export default function HeroSection() {
           <img src={LOGO_IMAGE} alt="Appolly" style={{ maxWidth: 152, maxHeight: 48, objectFit: "contain" }} />
         </div>
 
-        {/* Right nav links — Blog uses Link, Screenshot uses button */}
+       
         {NAV_RIGHT.map((item) =>
           item.label === "Blog" ? (
             <Link
@@ -181,7 +181,7 @@ export default function HeroSection() {
           )
         )}
 
-        {/* Download button */}
+       
         <button style={{
           position: "absolute", left: 1007, top: 5, width: 158, height: 50,
           borderRadius: 5, backgroundColor: "#5956E9", border: "none", cursor: "pointer",
@@ -192,19 +192,19 @@ export default function HeroSection() {
         </button>
       </div>
 
-      {/* Blue outline back box */}
+  
       <div style={{
         position: "absolute", left: 185, top: 321, width: 570, height: 535,
         border: "18px solid #7572FF", borderRadius: 4, pointerEvents: "none",
       }} />
 
-      {/* White content card */}
+     
       <div style={{
         position: "absolute", left: 135, top: 372, width: 570, height: 432,
         backgroundColor: "rgba(255,255,255,0.95)", borderRadius: 4,
       }} />
 
-      {/* Big heading */}
+   
       <div style={{
         position: "absolute", left: 165, top: 412, width: 517, height: 126,
         color: "#5956E9", fontFamily: "'Josefin Sans', sans-serif", fontSize: "48.83px",
@@ -213,7 +213,7 @@ export default function HeroSection() {
         A Great App Makes Your Life Better
       </div>
 
-      {/* Paragraph */}
+     
       <p style={{
         position: "absolute", left: 165, top: 556, width: 487, height: 66, margin: 0,
         color: "#6C6C72", fontFamily: "'Josefin Sans', sans-serif", fontSize: "16px",
@@ -223,7 +223,7 @@ export default function HeroSection() {
         officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.
       </p>
 
-      {/* Download App Now label */}
+     
       <div style={{
         position: "absolute", left: 165, top: 674, width: 289, height: 38,
         color: "#232233", fontFamily: "'Josefin Sans', sans-serif", fontSize: "25px",
@@ -232,12 +232,12 @@ export default function HeroSection() {
         Download App Now
       </div>
 
-      {/* Store badges */}
+
       <img src={STORE_BADGES} alt="Download on Google Play and App Store"
         style={{ position: "absolute", left: 165, top: 717, width: 314, height: 47, objectFit: "contain" }}
       />
 
-      {/* Mobile image */}
+   
       <img src={MOBILE_IMAGE} alt="App interface"
         style={{
           position: "absolute", left: 760, top: 216, width: 646, height: 725,

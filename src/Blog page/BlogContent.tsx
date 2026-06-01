@@ -450,15 +450,16 @@ export default function BlogContent() {
               >
                
                 <svg width="8" height="12" viewBox="0 0 8 12" fill="none">
-                  <path d="M1 1L7 6L1 11" stroke="#5956E9" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M1 1L7 6L1 11Z" fill="#232233" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
                 <span
                   style={{
-                    color: "#6C6C72",
+                    color: "#232233",
                     fontFamily: "'Josefin Sans', sans-serif",
-                    fontSize: "16px",
-                    fontWeight: 400,
-                    lineHeight: "24px",
+                    fontSize: "20px",
+                    fontWeight: 600,
+                    lineHeight: "30px",
+                    textTransform: "uppercase",
                   }}
                 >
                   {cat}
@@ -474,7 +475,7 @@ export default function BlogContent() {
         <div style={{ height: 40 }} />
 
        
-        <div style={{ width: 306, minHeight: 139 }}>
+        <div style={{ width: , minHeight: 139 }}>
           <div
             style={{
               width: 80,
@@ -505,27 +506,20 @@ export default function BlogContent() {
                 key={tag}
                 style={{
                   padding: "6px 16px",
-                  border: "1px solid #E0E0EA",
-                  borderRadius: 4,
-                  cursor: "pointer",
-                  color: "#6C6C72",
+                  textDecorationLine: "underline",
+                  textDecorationStyle: "solid",
+                  textDecorationSkipInk: "none",
+                  textDecorationThickness: "auto",
+                  textUnderlineOffset: "auto",
+                  textUnderlinePosition: "from-font",
+                  textTransform: "uppercase",
+                  color: "#232233",
                   fontFamily: "'Josefin Sans', sans-serif",
-                  fontSize: "14px",
-                  fontWeight: 400,
-                  lineHeight: "22px",
+                  fontSize: "20px",
+                  fontWeight: 600,
+                  lineHeight: "30px",
                   whiteSpace: "nowrap",
-                  backgroundColor: "#FAFAFF",
                   transition: "background 0.2s",
-                }}
-                onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLDivElement).style.backgroundColor = "#5956E9";
-                  (e.currentTarget as HTMLDivElement).style.color = "#fff";
-                  (e.currentTarget as HTMLDivElement).style.borderColor = "#5956E9";
-                }}
-                onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLDivElement).style.backgroundColor = "#FAFAFF";
-                  (e.currentTarget as HTMLDivElement).style.color = "#6C6C72";
-                  (e.currentTarget as HTMLDivElement).style.borderColor = "#E0E0EA";
                 }}
               >
                 {tag}
