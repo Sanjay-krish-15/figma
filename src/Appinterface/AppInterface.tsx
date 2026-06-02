@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 
 const MOBILE_IMAGE = "src/Appinterface/Assets/App Screenshot.png"; 

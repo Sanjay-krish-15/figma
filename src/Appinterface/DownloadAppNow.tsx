@@ -1,5 +1,3 @@
-import React from "react";
-
 
 const MOBILE_IMAGE = "src/Appinterface/Assets/Union.png";        
 const STORE_BADGES = "src/Appinterface/Assets/Download Store.png";         

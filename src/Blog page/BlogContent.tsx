@@ -475,7 +475,7 @@ export default function BlogContent() {
         <div style={{ height: 40 }} />
 
        
-        <div style={{ width: , minHeight: 139 }}>
+        <div style={{ width: "100%", minHeight: 139 }}>
           <div
             style={{
               width: 80,

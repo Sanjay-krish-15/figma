@@ -1,4 +1,3 @@
-import { Bot } from "lucide-react";
 
 const BLOG_IMG_1   = "src/OurRecentBlog/Assets/image.png";   
 const BLOG_IMG_2   = "src/OurRecentBlog/Assets/image-1.png"; 

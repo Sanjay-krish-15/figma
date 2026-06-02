@@ -1,4 +1,4 @@
-import React from "react";
+
 
 const PHONE_IMAGE = "src/Aboutsection/Assets/android-smartphone.png"; 
 const TICK_ICON   = "src/Aboutsection/Assets/tick-icon.png"; 

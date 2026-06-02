@@ -1,4 +1,3 @@
-import React from "react";
 
 const BG_IMAGE     = "src/Appfeatures/Assets/Background Image.png";   
 const MOBILE_IMAGE = "src/Appfeatures/Assets/App.png";     
